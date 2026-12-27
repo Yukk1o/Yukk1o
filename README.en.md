@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/yukino-mahiru.png" width="100%" alt="Yukk1o · Java, Go and GIS · Yukino Yukinoshita and Mahiru Shiina">
-</p>
-
 <p>
   <img src="./assets/hello.svg" width="245" alt="Hi, I'm Yukk1o!">
 </p>
@@ -23,7 +19,3 @@
 - [**Qingniao Takeout**](https://github.com/Yukk1o/qingniao-takeout) · A multi-vendor food delivery platform built on Sky Takeout.
 - [**Strait**](https://github.com/Yukk1o/Strait) · An AI gateway in Go with model routing and provider failover.
 - [**EasyTermUI**](https://github.com/Yukk1o/EasyTermUI) · A Java terminal UI library with responsive layouts, built on JLine.
-
-<p align="center">
-  <sub>Artwork sources　<a href="https://www.tbs.co.jp/anime/oregairu/character/chara02.html">Yukino Yukinoshita · TBS</a>　✧　<a href="https://www.animatetimes.com/news/details.php?id=1672901821">Mahiru Shiina · Animate Times</a></sub>
-</p>

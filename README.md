@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/yukino-mahiru.png" width="100%" alt="Yukk1o · Java、Go 与 GIS · 雪之下雪乃和椎名真昼">
-</p>
-
 <p>
   <img src="./assets/hello.svg" width="245" alt="Hi, I'm Yukk1o!">
 </p>
@@ -23,7 +19,3 @@
 - [**青鸟外卖**](https://github.com/Yukk1o/qingniao-takeout) · 基于苍穹外卖改造的多商家外卖平台。
 - [**Strait**](https://github.com/Yukk1o/Strait) · 用 Go 写的 AI 网关，支持多模型路由和故障切换。
 - [**EasyTermUI**](https://github.com/Yukk1o/EasyTermUI) · 基于 JLine 的 Java 终端组件库，支持自适应布局。
-
-<p align="center">
-  <sub>页头画面取自　<a href="https://www.tbs.co.jp/anime/oregairu/character/chara02.html">雪之下雪乃 · TBS</a>　✧　<a href="https://www.animatetimes.com/news/details.php?id=1672901821">椎名真昼 · Animate Times</a></sub>
-</p>
