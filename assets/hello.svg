@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="40" viewBox="0 0 250 40" role="img" aria-label="Hi, I’m Yukk1o!">
+  <style>
+    text { fill:#5866a3; font: bold 24px 'Cascadia Mono',Consolas,monospace }
+    .caret {fill:#e49591}
+    @media (prefers-color-scheme:dark) {text {fill:#bfcfff}}
+    @media (prefers-reduced-motion:no-preference) {
+      #reveal {animation: typing 1.3s steps(15,end) both}
+      .caret {animation: slide 1.3s steps(15,end) both, blink 1.1s step-end 1.3s 3}
+    }
+    @keyframes typing {from{width:0px} to{width:213px}}
+    @keyframes slide {from{transform:translateX(-213px)} to{transform:translateX(0px)}}
+    @keyframes blink {50%{opacity:0}}
+  </style>
+  <defs><clipPath id="line"><rect id="reveal" width="213" height="40"/></clipPath></defs>
+  <text x="0" y="29" textLength="212" lengthAdjust="spacingAndGlyphs" clip-path="url(#line)">Hi, I'm Yukk1o!</text>
+  <rect class="caret" x="214" y="7" width="3" height="26" rx="1"/>
+</svg>
